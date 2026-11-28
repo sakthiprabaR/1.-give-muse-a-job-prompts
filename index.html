@@ -77,6 +77,7 @@ a{color:var(--accent)}
 .copy-col,.open-col{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
 .copy-btn,.open-btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--accent-ink);border:none;border-radius:10px;padding:11px 16px;font-size:1rem;font-weight:800;cursor:pointer;min-height:44px}
 .copy-btn:active,.open-btn:active{transform:translateY(1px)}
+.copy-btn{background:var(--accent-soft);color:var(--ink);border:1px solid var(--line)}
 .permalink{font-size:.85rem;padding:6px 0}
 .copied-note,.status-note{font-size:.9rem;font-weight:700;color:var(--accent);min-height:1.2em}
 .qr-block{margin:0;text-align:center;flex:0 0 118px}
@@ -154,6 +155,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Catches the errors that cost money and missed appointments.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="1" aria-label="Copy prompt — Chapter 1: The four-point check: name, date, amount, link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="1" aria-label="Open with Muse — Chapter 1: The four-point check: name, date, amount, link">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -184,6 +189,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Finds the real work in 5 minutes instead of 45 minutes of scanning.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="2" aria-label="Copy prompt — Chapter 2: Action-needed inbox, not unread inbox">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="2" aria-label="Open with Muse — Chapter 2: Action-needed inbox, not unread inbox">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -214,6 +223,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Readers commonly find $20–80/month in creep and duplicates.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="3" aria-label="Copy prompt — Chapter 3: Subscription price-creep detector">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="3" aria-label="Open with Muse — Chapter 3: Subscription price-creep detector">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -244,6 +257,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Prevents months of subtly wrong personalisation.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="4" aria-label="Copy prompt — Chapter 4: Memory audit: what Muse thinks it knows about you">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="4" aria-label="Open with Muse — Chapter 4: Memory audit: what Muse thinks it knows about you">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -274,6 +291,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Consistent behaviour instead of re-explaining weekly.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="5" aria-label="Copy prompt — Chapter 5: The standing-rules document (your personal constitution)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="5" aria-label="Open with Muse — Chapter 5: The standing-rules document (your personal constitution)">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -304,6 +325,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Saves restarting long tasks; errors become standing rules.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="6" aria-label="Copy prompt — Chapter 6: When Muse gets it wrong: the 3-line correction protocol">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="6" aria-label="Open with Muse — Chapter 6: When Muse gets it wrong: the 3-line correction protocol">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -334,6 +359,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Speed on small things, safety on big things.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="7" aria-label="Copy prompt — Chapter 7: Approval gates by money and irreversibility">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="7" aria-label="Open with Muse — Chapter 7: Approval gates by money and irreversibility">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -364,6 +393,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Prevents acting on stale prices and schedules.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="8" aria-label="Copy prompt — Chapter 8: Source-or-silent rule for changing facts">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="8" aria-label="Open with Muse — Chapter 8: Source-or-silent rule for changing facts">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -394,6 +427,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Prevents missed deadlines caused by thread drift.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="9" aria-label="Copy prompt — Chapter 9: Deadline extraction from long threads">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="9" aria-label="Open with Muse — Chapter 9: Deadline extraction from long threads">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -424,6 +461,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Nothing important stays trapped in an inbox.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="10" aria-label="Copy prompt — Chapter 10: Inbox-to-task converter with owners and dates">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="10" aria-label="Open with Muse — Chapter 10: Inbox-to-task converter with owners and dates">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -454,6 +495,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Monday starts clear; ~1 hour of Monday re-orientation saved.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="11" aria-label="Copy prompt — Chapter 11: Sunday reset: the 20-minute week-closing ritual">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="11" aria-label="Open with Muse — Chapter 11: Sunday reset: the 20-minute week-closing ritual">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -484,6 +529,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Ends repeat debates; hours saved per project.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="12" aria-label="Copy prompt — Chapter 12: Decision log that writes itself">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="12" aria-label="Open with Muse — Chapter 12: Decision log that writes itself">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -514,6 +563,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Faster follow-through without awkward double-chasing.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="13" aria-label="Copy prompt — Chapter 13: Follow-up chaser that does not nag the wrong person">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="13" aria-label="Open with Muse — Chapter 13: Follow-up chaser that does not nag the wrong person">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -544,6 +597,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Cleaner answers; sensitive topics stay separated.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="14" aria-label="Copy prompt — Chapter 14: Side-chat architecture: one room per job, not one endless chat">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="14" aria-label="Open with Muse — Chapter 14: Side-chat architecture: one room per job, not one endless chat">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -574,6 +631,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Trust built on evidence, not vibes.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="15" aria-label="Copy prompt — Chapter 15: Delegation ladder: earn autonomy in stages">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="15" aria-label="Open with Muse — Chapter 15: Delegation ladder: earn autonomy in stages">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -604,6 +665,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Prevents silent drift and forgotten drafts becoming real.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="16" aria-label="Copy prompt — Chapter 16: The undo list: what Muse changed, in order">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="16" aria-label="Open with Muse — Chapter 16: The undo list: what Muse changed, in order">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -634,6 +699,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Compounding reliability — the book&#x27;s most underrated habit.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="17" aria-label="Copy prompt — Chapter 17: Monthly error log review">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="17" aria-label="Open with Muse — Chapter 17: Monthly error log review">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -664,6 +733,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Compounding prompt quality; no lost best versions.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="18" aria-label="Copy prompt — Chapter 18: Prompt library with version numbers">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="18" aria-label="Open with Muse — Chapter 18: Prompt library with version numbers">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -694,6 +767,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Goals move weekly instead of being reviewed yearly.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="19" aria-label="Copy prompt — Chapter 19: Goal-to-weekly-action translator">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="19" aria-label="Open with Muse — Chapter 19: Goal-to-weekly-action translator">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -724,6 +801,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> One call can save $100–400/year per contract.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="20" aria-label="Copy prompt — Chapter 20: Renewal negotiation prep sheet">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="20" aria-label="Open with Muse — Chapter 20: Renewal negotiation prep sheet">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -763,6 +844,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Avoids repeated overpaying; 10 minutes saved per buy and a record to learn from.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="21" aria-label="Copy prompt — Chapter 21: The 1–2 share value-buy check">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="21" aria-label="Open with Muse — Chapter 21: The 1–2 share value-buy check">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -793,6 +878,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> No action email buried under marketing; ~20 min/week saved.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="22" aria-label="Copy prompt — Chapter 22: Broker email truth file">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="22" aria-label="Open with Muse — Chapter 22: Broker email truth file">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -823,6 +912,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Stops silent position creep; keeps position size intentional.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="23" aria-label="Copy prompt — Chapter 23: Average-cost drift alert">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="23" aria-label="Open with Muse — Chapter 23: Average-cost drift alert">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -853,6 +946,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Paid days earlier; typical gain dwarfs the book price.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="24" aria-label="Copy prompt — Chapter 24: Invoice chaser with a memory">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="24" aria-label="Open with Muse — Chapter 24: Invoice chaser with a memory">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -883,6 +980,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Problems seen 2 weeks early, when they are fixable.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="25" aria-label="Copy prompt — Chapter 25: Weekly cash-flow one-pager">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="25" aria-label="Open with Muse — Chapter 25: Weekly cash-flow one-pager">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -913,6 +1014,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Missed-deadline penalties and stress avoided.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="26" aria-label="Copy prompt — Chapter 26: Government and official-letter translator">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="26" aria-label="Open with Muse — Chapter 26: Government and official-letter translator">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -943,6 +1048,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Faster forms without dangerous invented details.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="27" aria-label="Copy prompt — Chapter 27: Form-filling assistant that never invents an answer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="27" aria-label="Open with Muse — Chapter 27: Form-filling assistant that never invents an answer">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -973,6 +1082,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Prevents lock-in and surprise renewals.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="28" aria-label="Copy prompt — Chapter 28: Contract red-flag finder — plain English, not legal advice">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="28" aria-label="Open with Muse — Chapter 28: Contract red-flag finder — plain English, not legal advice">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1003,6 +1116,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> 30 minutes saved every Friday; more accurate than memory.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="29" aria-label="Copy prompt — Chapter 29: Weekly status report from your own traces">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="29" aria-label="Open with Muse — Chapter 29: Weekly status report from your own traces">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1033,6 +1150,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Better first meetings; 30–45 min of prep saved each time.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="30" aria-label="Copy prompt — Chapter 30: One-page brief before any meeting with a stranger">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="30" aria-label="Open with Muse — Chapter 30: One-page brief before any meeting with a stranger">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1063,6 +1184,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Avoids the cheapest-quote trap; can save hundreds to thousands.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="31" aria-label="Copy prompt — Chapter 31: Proposal and quote comparison on equal terms">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="31" aria-label="Open with Muse — Chapter 31: Proposal and quote comparison on equal terms">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1093,6 +1218,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> No missed forms or empty lunch accounts; 15 min/week saved.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="32" aria-label="Copy prompt — Chapter 32: School admin radar: balances, forms and deadlines">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="32" aria-label="Open with Muse — Chapter 32: School admin radar: balances, forms and deadlines">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1123,6 +1252,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Fewer missed pickups and double-booked evenings.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="33" aria-label="Copy prompt — Chapter 33: Family calendar collision finder">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="33" aria-label="Open with Muse — Chapter 33: Family calendar collision finder">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1153,6 +1286,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Hundreds recovered that would have been forgotten.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="34" aria-label="Copy prompt — Chapter 34: Deposit and refund tracker">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="34" aria-label="Open with Muse — Chapter 34: Deposit and refund tracker">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1183,6 +1320,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> No more expired return windows on unwanted items.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="35" aria-label="Copy prompt — Chapter 35: Warranty and return-window watcher">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="35" aria-label="Open with Muse — Chapter 35: Warranty and return-window watcher">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1213,6 +1354,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Avoids false bargains worth $50–300 per big purchase.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="36" aria-label="Copy prompt — Chapter 36: Total-cost purchase comparator (not sticker price)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="36" aria-label="Open with Muse — Chapter 36: Total-cost purchase comparator (not sticker price)">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1243,6 +1388,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Immunity to fake sales; overpaying avoided.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="37" aria-label="Copy prompt — Chapter 37: Price-history and fake-discount detector">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="37" aria-label="Open with Muse — Chapter 37: Price-history and fake-discount detector">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1273,6 +1422,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Weekly food spend controlled; fewer wasted ingredients.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="38" aria-label="Copy prompt — Chapter 38: Grocery list from meals, budget and store layout">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="38" aria-label="Open with Muse — Chapter 38: Grocery list from meals, budget and store layout">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1303,6 +1456,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Less waste (often $30–60/month) and fewer midweek shops.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="39" aria-label="Copy prompt — Chapter 39: Meal plan from what is already in the house">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="39" aria-label="Open with Muse — Chapter 39: Meal plan from what is already in the house">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1333,6 +1490,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Faster care admin; nothing waits months unnoticed.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="40" aria-label="Copy prompt — Chapter 40: Appointment and referral chaser">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="40" aria-label="Open with Muse — Chapter 40: Appointment and referral chaser">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1363,6 +1524,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Billing errors caught can save hundreds per bill.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="41" aria-label="Copy prompt — Chapter 41: Health paperwork organiser: bills, EOBs and letters">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="41" aria-label="Open with Muse — Chapter 41: Health paperwork organiser: bills, EOBs and letters">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1393,6 +1558,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Reduces phishing and wrong-portal payments.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="42" aria-label="Copy prompt — Chapter 42: Link and attachment safety read">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="42" aria-label="Open with Muse — Chapter 42: Link and attachment safety read">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1423,6 +1592,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Stops estimate-based itineraries collapsing on the day.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="43" aria-label="Copy prompt — Chapter 43: Confidence labels on every plan">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="43" aria-label="Open with Muse — Chapter 43: Confidence labels on every plan">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1453,6 +1626,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Better decisions on purchases, hires and investments.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="44" aria-label="Copy prompt — Chapter 44: Second-pass skeptic: ask Muse to argue against itself">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="44" aria-label="Open with Muse — Chapter 44: Second-pass skeptic: ask Muse to argue against itself">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1483,6 +1660,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Makes summaries auditable in minutes.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="45" aria-label="Copy prompt — Chapter 45: Screenshot-to-source matching">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="45" aria-label="Open with Muse — Chapter 45: Screenshot-to-source matching">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1513,6 +1694,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Avoids double payments, double bookings and missed overlaps.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="46" aria-label="Copy prompt — Chapter 46: Duplicate and double-booking detector">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="46" aria-label="Open with Muse — Chapter 46: Duplicate and double-booking detector">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1543,6 +1728,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Catches tone and invention errors in 2 minutes.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="47" aria-label="Copy prompt — Chapter 47: The pre-send read-aloud test">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="47" aria-label="Open with Muse — Chapter 47: The pre-send read-aloud test">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1573,6 +1762,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Catches blind spots before the real recipient does.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="48" aria-label="Copy prompt — Chapter 48: Two-Muse check for high-stakes drafts (self-review in a fresh chat)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="48" aria-label="Open with Muse — Chapter 48: Two-Muse check for high-stakes drafts (self-review in a fresh chat)">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1603,6 +1796,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Protects time — the payoff compounds weekly.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="49" aria-label="Copy prompt — Chapter 49: Say-no draft library">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="49" aria-label="Open with Muse — Chapter 49: Say-no draft library">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1633,6 +1830,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Skills finished instead of courses collected; ~5 hrs/week structured.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="50" aria-label="Copy prompt — Chapter 50: Learn anything in 20-minute daily loops">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="50" aria-label="Open with Muse — Chapter 50: Learn anything in 20-minute daily loops">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1672,6 +1873,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Saves ~30 min/week of checking; no material change missed.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="51" aria-label="Copy prompt — Chapter 51: Weekly IPO watch that only speaks when something material changes">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="51" aria-label="Open with Muse — Chapter 51: Weekly IPO watch that only speaks when something material changes">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1702,6 +1907,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Prevents a missed deadline or accidental double allocation; saves hours of inbox hunting.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="52" aria-label="Copy prompt — Chapter 52: Multi-broker IPO allocation tracker">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="52" aria-label="Open with Muse — Chapter 52: Multi-broker IPO allocation tracker">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1732,6 +1941,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Removes impulse decisions; protects the original risk limit.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="53" aria-label="Copy prompt — Chapter 53: IPO sell-or-hold decision sheet — written before pricing">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="53" aria-label="Open with Muse — Chapter 53: IPO sell-or-hold decision sheet — written before pricing">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1762,6 +1975,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Prevents budgeting on income that was never declared.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="54" aria-label="Copy prompt — Chapter 54: Dividend reality check — declared vs estimated">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="54" aria-label="Open with Muse — Chapter 54: Dividend reality check — declared vs estimated">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1792,6 +2009,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> One clear page replaces guesswork; drift caught early.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="55" aria-label="Copy prompt — Chapter 55: Concentration and cash check — monthly one-pager">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="55" aria-label="Open with Muse — Chapter 55: Concentration and cash check — monthly one-pager">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1822,6 +2043,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Cuts doom-scrolling and reactive trades; ~30 min/day saved.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="56" aria-label="Copy prompt — Chapter 56: News-to-holding impact filter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="56" aria-label="Open with Muse — Chapter 56: News-to-holding impact filter">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1852,6 +2077,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Calmer decisions; 1–2 hours of scattered reading saved per earnings week.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="57" aria-label="Copy prompt — Chapter 57: Earnings-week prep in 15 minutes">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="57" aria-label="Open with Muse — Chapter 57: Earnings-week prep in 15 minutes">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1882,6 +2111,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Avoids the classic costly error: wrong expiry or unintended size.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="58" aria-label="Copy prompt — Chapter 58: Options fill translator">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="58" aria-label="Open with Muse — Chapter 58: Options fill translator">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1912,6 +2145,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Protects a tax loss that is easy to lose by accident.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="59" aria-label="Copy prompt — Chapter 59: Tax-lot and wash-sale early warning list">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="59" aria-label="Open with Muse — Chapter 59: Tax-lot and wash-sale early warning list">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1942,6 +2179,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Makes concentration visible before it becomes a loss.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="60" aria-label="Copy prompt — Chapter 60: Gold and single-theme position sizer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="60" aria-label="Open with Muse — Chapter 60: Gold and single-theme position sizer">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -1972,6 +2213,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Turns trading into learning; prevents repeating the same exit mistake.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="61" aria-label="Copy prompt — Chapter 61: Sell-reason journal">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="61" aria-label="Open with Muse — Chapter 61: Sell-reason journal">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2002,6 +2247,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Unpaid extra work converted to paid work.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="62" aria-label="Copy prompt — Chapter 62: Scope-creep shield for client work">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="62" aria-label="Open with Muse — Chapter 62: Scope-creep shield for client work">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2032,6 +2281,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Same-day proposals that mirror what the client actually said.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="63" aria-label="Copy prompt — Chapter 63: Meeting-notes to proposal in 30 minutes">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="63" aria-label="Open with Muse — Chapter 63: Meeting-notes to proposal in 30 minutes">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2062,6 +2315,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Faster quotes, higher win rate.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="64" aria-label="Copy prompt — Chapter 64: Enquiry-to-quote speed system">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="64" aria-label="Open with Muse — Chapter 64: Enquiry-to-quote speed system">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2092,6 +2349,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Revenue from relationships already earned.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="65" aria-label="Copy prompt — Chapter 65: Quiet-client reactivation list">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="65" aria-label="Open with Muse — Chapter 65: Quiet-client reactivation list">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2122,6 +2383,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> A 10% rise kept is worth more than any productivity tip.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="66" aria-label="Copy prompt — Chapter 66: Price-increase letter, done with maths">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="66" aria-label="Open with Muse — Chapter 66: Price-increase letter, done with maths">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2152,6 +2417,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Hours saved per client; fewer missed steps.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="67" aria-label="Copy prompt — Chapter 67: Client onboarding pack in one sitting">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="67" aria-label="Open with Muse — Chapter 67: Client onboarding pack in one sitting">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2182,6 +2451,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Accountant time (and fees) reduced; no lost deductions from lost receipts.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="68" aria-label="Copy prompt — Chapter 68: Tax-year paperwork gatherer (organisation only)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="68" aria-label="Open with Muse — Chapter 68: Tax-year paperwork gatherer (organisation only)">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2212,6 +2485,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> More reviews without awkward chasing.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="69" aria-label="Copy prompt — Chapter 69: Review and testimonial harvester">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="69" aria-label="Open with Muse — Chapter 69: Review and testimonial harvester">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2242,6 +2519,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Better hires; avoids a months-long bad-hire cost.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="70" aria-label="Copy prompt — Chapter 70: Hiring scorecard and interview pack">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="70" aria-label="Open with Muse — Chapter 70: Hiring scorecard and interview pack">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2272,6 +2553,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Minutes instead of hours when something breaks or renews.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="71" aria-label="Copy prompt — Chapter 71: Household document vault index">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="71" aria-label="Open with Muse — Chapter 71: Household document vault index">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2302,6 +2587,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Prevents expensive neglect — a missed service costs more than the rota.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="72" aria-label="Copy prompt — Chapter 72: Chore and maintenance rota that survives real life">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="72" aria-label="Open with Muse — Chapter 72: Chore and maintenance rota that survives real life">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2332,6 +2621,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> One day prevents a year of small losses.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="73" aria-label="Copy prompt — Chapter 73: Annual admin day: the once-a-year sweep">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="73" aria-label="Open with Muse — Chapter 73: Annual admin day: the once-a-year sweep">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2362,6 +2655,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Fewer rejected-claim surprises.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="74" aria-label="Copy prompt — Chapter 74: Insurance document plain-English map">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="74" aria-label="Open with Muse — Chapter 74: Insurance document plain-English map">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2392,6 +2689,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Catches leaks and errors early; ends bill guesswork.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="75" aria-label="Copy prompt — Chapter 75: Bill-vs-meter and usage mismatch finder">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="75" aria-label="Open with Muse — Chapter 75: Bill-vs-meter and usage mismatch finder">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2422,6 +2723,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> A switch based on real usage, not marketing averages.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="76" aria-label="Copy prompt — Chapter 76: Utility and tariff switching check — with your real usage">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="76" aria-label="Open with Muse — Chapter 76: Utility and tariff switching check — with your real usage">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2452,6 +2757,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Higher resolution rate; refunds that phone calls did not get.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="77" aria-label="Copy prompt — Chapter 77: Complaint letter that gets a reference number">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="77" aria-label="Open with Muse — Chapter 77: Complaint letter that gets a reference number">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2482,6 +2791,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> A move without a lost-deposit or no-internet week.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="78" aria-label="Copy prompt — Chapter 78: Moving-house admin sequencer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="78" aria-label="Open with Muse — Chapter 78: Moving-house admin sequencer">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2512,6 +2825,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> No night-before project panics.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="79" aria-label="Copy prompt — Chapter 79: Kids&#x27; homework and project deadline tracker">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="79" aria-label="Open with Muse — Chapter 79: Kids&#x27; homework and project deadline tracker">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2542,6 +2859,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Better use of a 15-minute appointment.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="80" aria-label="Copy prompt — Chapter 80: Clinician-visit question brief">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="80" aria-label="Open with Muse — Chapter 80: Clinician-visit question brief">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2581,6 +2902,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Reclaiming one dead 1-hour meeting saves ~50 hours/year.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="81" aria-label="Copy prompt — Chapter 81: Meeting cost and purpose check">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="81" aria-label="Open with Muse — Chapter 81: Meeting cost and purpose check">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2611,6 +2936,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Better hiring decisions; avoids a costly bad hire.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="82" aria-label="Copy prompt — Chapter 82: Reference-check question builder">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="82" aria-label="Open with Muse — Chapter 82: Reference-check question builder">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2641,6 +2970,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> One habit kept beats five abandoned.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="83" aria-label="Copy prompt — Chapter 83: Habit contract with a weekly honest review">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="83" aria-label="Open with Muse — Chapter 83: Habit contract with a weekly honest review">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2671,6 +3004,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> A queue that shrinks; 1–2 hrs/week of guilt-reading saved.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="84" aria-label="Copy prompt — Chapter 84: Reading queue with a finish line">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="84" aria-label="Open with Muse — Chapter 84: Reading queue with a finish line">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2701,6 +3038,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Registration becomes learning; duplicate sessions skipped.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="85" aria-label="Copy prompt — Chapter 85: Workshop and webinar value extractor">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="85" aria-label="Open with Muse — Chapter 85: Workshop and webinar value extractor">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2731,6 +3072,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Higher scores per hour of revision.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="86" aria-label="Copy prompt — Chapter 86: Exam and certification error log">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="86" aria-label="Open with Muse — Chapter 86: Exam and certification error log">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2761,6 +3106,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Confidence for the conversation that actually matters.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="87" aria-label="Copy prompt — Chapter 87: Language practice partner with a real-life script">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="87" aria-label="Open with Muse — Chapter 87: Language practice partner with a real-life script">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2791,6 +3140,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Turns data into one habit change instead of dashboard guilt.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="88" aria-label="Copy prompt — Chapter 88: Sleep and activity pattern review — questions, not conclusions">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="88" aria-label="Open with Muse — Chapter 88: Sleep and activity pattern review — questions, not conclusions">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2821,6 +3174,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Right-sized subscription; no mid-task cut-offs on big days.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="89" aria-label="Copy prompt — Chapter 89: Usage and cost budget for Muse itself">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="89" aria-label="Open with Muse — Chapter 89: Usage and cost budget for Muse itself">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2851,6 +3208,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Protects relationships and judgement where AI help backfires.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="90" aria-label="Copy prompt — Chapter 90: When to NOT use Muse — the stop list">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="90" aria-label="Open with Muse — Chapter 90: When to NOT use Muse — the stop list">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2881,6 +3242,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> No budget blown by add-ons; fair comparisons.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="91" aria-label="Copy prompt — Chapter 91: Flight + hotel + transfer true-total builder">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="91" aria-label="Open with Muse — Chapter 91: Flight + hotel + transfer true-total builder">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2911,6 +3276,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> A disruption becomes a lookup, not a crisis.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="92" aria-label="Copy prompt — Chapter 92: Trip plan with failure branches">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="92" aria-label="Open with Muse — Chapter 92: Trip plan with failure branches">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2941,6 +3310,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Excess and damage disputes largely prevented.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="93" aria-label="Copy prompt — Chapter 93: Car hire and rental trap checklist">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="93" aria-label="Open with Muse — Chapter 93: Car hire and rental trap checklist">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -2971,6 +3344,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> No door-refused tickets; fee surprises avoided.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="94" aria-label="Copy prompt — Chapter 94: Event ticket total and resale-risk check">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="94" aria-label="Open with Muse — Chapter 94: Event ticket total and resale-risk check">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -3001,6 +3378,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Meals that work for the whole table.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="95" aria-label="Copy prompt — Chapter 95: Restaurant booking with constraints that matter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="95" aria-label="Open with Muse — Chapter 95: Restaurant booking with constraints that matter">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -3031,6 +3412,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Clean settlements; no lost hundreds in untracked shares.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="96" aria-label="Copy prompt — Chapter 96: Who-owes-what splitter for shared houses and family events">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="96" aria-label="Open with Muse — Chapter 96: Who-owes-what splitter for shared houses and family events">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -3061,6 +3446,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> No duplicate gifts; calmer, on-budget occasions.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="97" aria-label="Copy prompt — Chapter 97: Gift and occasion ledger">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="97" aria-label="Open with Muse — Chapter 97: Gift and occasion ledger">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -3091,6 +3480,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Safer handovers; write it once, reuse it for years.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="98" aria-label="Copy prompt — Chapter 98: Household handover note for babysitters and house-sitters">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="98" aria-label="Open with Muse — Chapter 98: Household handover note for babysitters and house-sitters">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -3121,6 +3514,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> No lapsed treatments or emergency pet-shop runs.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="99" aria-label="Copy prompt — Chapter 99: Pet care log and reorder watcher">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="99" aria-label="Open with Muse — Chapter 99: Pet care log and reorder watcher">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -3151,6 +3548,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Avoids the most expensive family travel failure: denied boarding.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="100" aria-label="Copy prompt — Chapter 100: Family travel document check — weeks before, not at the airport">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="100" aria-label="Open with Muse — Chapter 100: Family travel document check — weeks before, not at the airport">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -3190,6 +3591,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Better appointments and no sibling information gaps.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="101" aria-label="Copy prompt — Chapter 101: Elder-care visit and medication-note organiser">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="101" aria-label="Open with Muse — Chapter 101: Elder-care visit and medication-note organiser">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -3220,6 +3625,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Fewer stock-outs and emergency-priced orders.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="102" aria-label="Copy prompt — Chapter 102: Stock and supplies reorder watcher (simple version)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="102" aria-label="Open with Muse — Chapter 102: Stock and supplies reorder watcher (simple version)">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -3250,6 +3659,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Faster credibility; fewer early mistakes.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="103" aria-label="Copy prompt — Chapter 103: New job first-90-days system">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="103" aria-label="Open with Muse — Chapter 103: New job first-90-days system">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -3280,6 +3693,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> No application killed by a missing reference.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="104" aria-label="Copy prompt — Chapter 104: University / college application deadline system">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="104" aria-label="Open with Muse — Chapter 104: University / college application deadline system">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -3310,6 +3727,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Faster offers/applications when speed decides.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="105" aria-label="Copy prompt — Chapter 105: House purchase / rental application pack">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="105" aria-label="Open with Muse — Chapter 105: House purchase / rental application pack">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -3340,6 +3761,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Stronger claims; less of the payout lost to missing proof.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="106" aria-label="Copy prompt — Chapter 106: Insurance claim evidence pack — built on day one">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="106" aria-label="Open with Muse — Chapter 106: Insurance claim evidence pack — built on day one">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -3370,6 +3795,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> The highest-value 2 hours in this entire section.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="107" aria-label="Copy prompt — Chapter 107: Emergency information pack for your household">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="107" aria-label="Open with Muse — Chapter 107: Emergency information pack for your household">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -3400,6 +3829,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Rights and money protected at the worst moment.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="108" aria-label="Copy prompt — Chapter 108: Redundancy / job-loss admin sprint">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="108" aria-label="Open with Muse — Chapter 108: Redundancy / job-loss admin sprint">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -3430,6 +3863,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> No missed entitlements or waitlist windows.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="109" aria-label="Copy prompt — Chapter 109: New baby / new dependent admin pack">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="109" aria-label="Open with Muse — Chapter 109: New baby / new dependent admin pack">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -3460,6 +3897,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Prevents penalties and account chaos; one less burden.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="110" aria-label="Copy prompt — Chapter 110: Bereavement admin organiser — practical, gentle, checklist-only">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="110" aria-label="Open with Muse — Chapter 110: Bereavement admin organiser — practical, gentle, checklist-only">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -3490,6 +3931,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Lower legal bills; faster, calmer process.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="111" aria-label="Copy prompt — Chapter 111: Divorce / separation document gatherer (organisation only)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="111" aria-label="Open with Muse — Chapter 111: Divorce / separation document gatherer (organisation only)">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -3520,6 +3965,10 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
         <p class="payoff"><strong>Payoff:</strong> Deadlines met; decisions made advised, not rushed.</p>
         <div class="card-actions">
           <div class="open-col">
+            <button class="copy-btn" type="button" data-copy="112" aria-label="Copy prompt — Chapter 112: Retirement / pension paperwork sequencer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy prompt
+            </button>
             <button class="open-btn" type="button" data-open="112" aria-label="Open with Muse — Chapter 112: Retirement / pension paperwork sequencer">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
               Open with Muse
@@ -3582,6 +4031,22 @@ footer{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;color:v
       } else {
         copyFallback();
       }
+    });
+  });
+
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n=btn.getAttribute('data-copy');
+      var el=document.getElementById('prompt-'+n);
+      var text=el ? el.textContent.trim() : '';
+      var note=document.getElementById('copied-'+n);
+      function setNote(msg){ if(note){ note.textContent=msg; setTimeout(function(){ if(note) note.textContent=''; },3600); } }
+      function ok(success){
+        if(success){ showToast('Chapter '+n+' prompt copied \u2014 paste it into Muse'); setNote('\u2713 Copied \u2014 paste into Muse'); }
+        else{ showToast('Copy did not work here \u2014 long-press the prompt text to copy it manually'); setNote('Copy failed \u2014 long-press the prompt text'); }
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(function(){ok(true)}, function(){fallbackCopy(text, ok)}); }
+      else{ fallbackCopy(text, ok); }
     });
   });
 
